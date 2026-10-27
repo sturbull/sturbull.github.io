@@ -12,7 +12,8 @@ title-block-banner: false
 
 [Steven Turnbull, PhD]{.smt-display}
 
-[I'm a data scientist and researcher. I enjoy [learning]{.smt-mark} new things and [solving]{.smt-mark} problems.]{.smt-lead}
+[Kia ora! I'm a data scientist and researcher.\
+I enjoy [learning]{.smt-mark} new things and [solving]{.smt-mark} problems.]{.smt-lead}
 :::
 
 ::::::: smt-cards

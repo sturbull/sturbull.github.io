@@ -2,6 +2,12 @@
 # To add one: save the image in static/visualisations/ (keep it under ~2 MB),
 # then add an entry below. `code` is where the "View code" link goes.
 
+- title: Voronoi of NZ Film Locations
+  date: 2026-11-24
+  image: static/visualisations/Voronoi_NZ_Film_2026_11_24.png
+  description: Exploring voronoi maps using the tidytuesday dataset from Movie Scene Map.
+  code: https://github.com/sturbull/tidytuesday/blob/master/code/2026_11_24_tidy_tuesday.Rmd
+
 - title: Salary Change by Field of Study
   date: 2026-10-20
   image: static/visualisations/2026-10-20-plot.png

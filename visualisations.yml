@@ -38,6 +38,12 @@
   description: A treemap per state, laid out as a map, showing Democrat, Republican and other vote shares.
   code: https://github.com/sturbull/tidytuesday/blob/master/code/2023_11_07_tidy_tuesday.Rmd
 
+- title: Roads of Aotearoa New Zealand
+  date: 2023-11-06
+  image: static/visualisations/2023-11-06-nz-roads.png
+  description: The NZ road network coloured by road class, from highways down to residential streets. Data from Beere (2016), GeoHealth Laboratory.
+  code: https://github.com/sturbull/mappingNZ/blob/main/code/nz_roads.qmd
+
 - title: Horror legends
   date: 2023-10-31
   image: static/visualisations/2023-10-31-horror-legends.png

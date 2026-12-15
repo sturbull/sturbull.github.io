@@ -140,15 +140,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link rel="stylesheet" href="../../styles.css">
 <meta property="og:title" content="First Set: Web Scraping and Geocoding – Steven Turnbull, PhD">
 <meta property="og:description" content="In this post, I look at how you can use a combination of webscraping and geocoding to get information on the location of Tennis courts in Auckland, New Zealand.">
-<meta property="og:image" content="https://sturbull.github.io/posts/tennis/Screenshot_2024-08-31_-_map.png">
+<meta property="og:image" content="./Screenshot_2024-08-31_-_map.png">
 <meta property="og:site_name" content="Steven Turnbull, PhD">
-<meta property="og:image:height" content="1230">
-<meta property="og:image:width" content="1815">
 <meta name="twitter:title" content="First Set: Web Scraping and Geocoding – Steven Turnbull, PhD">
 <meta name="twitter:description" content="In this post, I look at how you can use a combination of webscraping and geocoding to get information on the location of Tennis courts in Auckland, New Zealand.">
-<meta name="twitter:image" content="https://sturbull.github.io/posts/tennis/Screenshot_2024-08-31_-_map.png">
-<meta name="twitter:image-height" content="1230">
-<meta name="twitter:image-width" content="1815">
+<meta name="twitter:image" content="./Screenshot_2024-08-31_-_map.png">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
@@ -845,7 +841,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/sturbull\.github\.io\/");
+        var filterRegex = new RegExp('/' + window.location.host + '/');
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

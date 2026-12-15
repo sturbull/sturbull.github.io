@@ -125,15 +125,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link rel="stylesheet" href="../../styles.css">
 <meta property="og:title" content="Automating Emails from R – Steven Turnbull, PhD">
 <meta property="og:description" content="In this post, I show you how to send emails directly from R, containing contents made in Quarto.">
-<meta property="og:image" content="https://sturbull.github.io/posts/automation/test_email_example.png">
+<meta property="og:image" content="./test_email_example.png">
 <meta property="og:site_name" content="Steven Turnbull, PhD">
-<meta property="og:image:height" content="1113">
-<meta property="og:image:width" content="1588">
 <meta name="twitter:title" content="Automating Emails from R – Steven Turnbull, PhD">
 <meta name="twitter:description" content="In this post, I show you how to send emails directly from R, containing contents made in Quarto.">
-<meta name="twitter:image" content="https://sturbull.github.io/posts/automation/test_email_example.png">
-<meta name="twitter:image-height" content="1113">
-<meta name="twitter:image-width" content="1588">
+<meta name="twitter:image" content="./test_email_example.png">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
@@ -739,7 +735,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/sturbull\.github\.io\/");
+        var filterRegex = new RegExp('/' + window.location.host + '/');
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

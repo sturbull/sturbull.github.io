@@ -1,0 +1,21 @@
+---
+pagetitle: "Projects | Steven Turnbull, PhD"
+description: "Projects Steven Turnbull is working on."
+page-layout: full
+toc: false
+title-block-banner: false
+---
+
+::::::::: smt-page
+::: smt-page-head
+[Projects]{.smt-display}
+
+[Things I'm building outside of work, most still in progress.]{.smt-lead}
+:::
+
+:::: smt-section
+::: smt-list
+-   [Bayesian football forecasts](https://sturbull.github.io/bayes-football/){.smt-list-title} A Bayesian model of football results that forecasts the 2026-27 EFL Championship table from 10,000 simulated seasons. [Site](https://sturbull.github.io/bayes-football/){.smt-badge .smt-badge-link} [Code](https://github.com/sturbull/bayes-football){.smt-badge .smt-badge-link}
+:::
+::::
+:::::::::

@@ -38,6 +38,16 @@ I enjoy [learning]{.smt-mark} new things and [solving]{.smt-mark} problems.]{.sm
 :::
 
 ::: {.smt-card .smt-glow}
+[<i class="bi bi-kanban"></i>]{.smt-card-icon}
+
+[Projects](projects.qmd){.smt-card-title .stretched-link}
+
+[Things I'm building, such as a Bayesian football forecast.]{.smt-card-desc}
+
+[<i class="bi bi-arrow-right"></i>]{.smt-card-arrow}
+:::
+
+::: {.smt-card .smt-glow}
 [<i class="bi bi-mortarboard"></i>]{.smt-card-icon}
 
 [Publications](publications.qmd){.smt-card-title .stretched-link}

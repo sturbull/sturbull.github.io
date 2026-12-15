@@ -1,0 +1,15 @@
+# Link check settings for the rendered site in _site/.
+
+max_retries = 3
+timeout = 30
+accept = ["200..=299", "403", "429"]
+
+# Sites that reject automated requests whatever the link's state.
+exclude = [
+  "^https://(www\\.)?linkedin\\.com",
+  "^https://scholar\\.google\\.",
+  "^https://(www\\.)?researchgate\\.net",
+  "^https://myaccount\\.google\\.com",
+]
+
+exclude_path = ["_site/site_libs"]
